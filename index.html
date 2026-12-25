@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11100e">
+<title>HESSEN ALSHOKFY | Menu</title>
+<style>
+:root{--bg:#11100e;--panel:#1b1916;--gold:#d6b36a;--muted:#aaa39a;--line:#373128}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f6f1e8;font-family:Tahoma,Arial,sans-serif}
+.hero{min-height:340px;padding:48px 22px 38px;text-align:center;display:grid;place-content:center;background:linear-gradient(180deg,rgba(0,0,0,.25),#11100e),radial-gradient(ellipse at 50% 0%,#5a4525 0%,#211b12 48%,#11100e 78%)}
+.eyebrow{color:var(--gold);letter-spacing:4px;font:12px Georgia,serif}.hero h1{font:clamp(34px,8vw,62px) Georgia,serif;letter-spacing:2px;margin:17px 0 8px}.hero p{color:#d4cabb;margin:0;font-size:14px}
+.rule{width:64px;height:2px;background:var(--gold);margin:24px auto}
+main{max-width:850px;margin:auto;padding:0 18px 60px}.intro{text-align:center;color:var(--muted);font-size:13px;line-height:1.9;margin:24px auto 30px}
+nav{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 auto 30px}
+nav a{color:var(--gold);border:1px solid #66532f;padding:9px 15px;border-radius:30px;text-decoration:none;font-size:13px}
+section{margin:34px 0;scroll-margin-top:20px}.section-title{display:flex;align-items:center;gap:12px;margin-bottom:15px}.section-title h2{font:25px Georgia,serif;color:var(--gold);margin:0;white-space:nowrap}.section-title:after{content:"";height:1px;background:var(--line);flex:1}
+.item{display:flex;justify-content:space-between;gap:15px;padding:15px 2px;border-bottom:1px solid #29251f}.item h3{font-size:15px;margin:0 0 6px;font-weight:600}.item p{font-size:12px;color:var(--muted);margin:0;line-height:1.7}.price{color:var(--gold);white-space:nowrap;font-weight:bold;font-size:14px;padding-top:2px}
+.note{text-align:center;color:var(--muted);font-size:11px;margin:34px 0 10px}
+footer{text-align:center;border-top:1px solid var(--line);padding:25px 12px 35px;color:var(--muted);font:12px Georgia,serif;letter-spacing:2px}
+@media(min-width:650px){.hero{min-height:400px}.item{padding:18px 4px}.item h3{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">A TASTE OF ELEGANCE</div>
+  <h1>HESSEN ALSHOKFY</h1>
+  <p>RESTAURANT · CAFÉ · MENU</p>
+  <div class="rule"></div>
+  <p>قائمة مختارة بعناية — مذاق يليق بك</p>
+</header>
+<main>
+  <p class="intro">أهلاً بك في قائمتنا. اختر من مجموعة من الأطباق والمشروبات المُحضّرة لتمنحك تجربة مميزة.<br>هذه نسخة تجريبية قابلة للتعديل باسم ونشاط أي مطعم.</p>
+  <nav aria-label="أقسام المنيو">
+    <a href="#breakfast">فطار</a><a href="#main">أطباق رئيسية</a><a href="#dessert">حلويات</a><a href="#drinks">مشروبات</a>
+  </nav>
+  <section id="breakfast">
+    <div class="section-title"><h2>Breakfast</h2></div>
+    <article class="item"><div><h3>فطار شرقي</h3><p>تشكيلة جبن، فول، طعمية، بيض، ومخبوزات طازجة.</p></div><span class="price">١٢٠ ج.م</span></article>
+    <article class="item"><div><h3>أومليت كلاسيك</h3><p>بيض طازج مع خضروات وتوست محمص.</p></div><span class="price">٨٥ ج.م</span></article>
+    <article class="item"><div><h3>ساندوتش حلومي</h3><p>جبنة حلومي مشوية، طماطم، وجرجير.</p></div><span class="price">٩٥ ج.م</span></article>
+  </section>
+  <section id="main">
+    <div class="section-title"><h2>Main Course</h2></div>
+    <article class="item"><div><h3>تشكن جريل</h3><p>صدر دجاج مشوي، أرز بالأعشاب، وخضروات سوتيه.</p></div><span class="price">١٨٥ ج.م</span></article>
+    <article class="item"><div><h3>باستا ألفريدو</h3><p>مكرونة بصوص كريمي، مشروم، وقطع الدجاج.</p></div><span class="price">١٦٥ ج.م</span></article>
+    <article class="item"><div><h3>برجر كلاسيك</h3><p>قطعة برجر، جبنة، خس، وطماطم مع البطاطس.</p></div><span class="price">١٧٠ ج.م</span></article>
+  </section>
+  <section id="dessert">
+    <div class="section-title"><h2>Desserts</h2></div>
+    <article class="item"><div><h3>تشيز كيك</h3><p>قطعة تشيز كيك بصوص الفراولة.</p></div><span class="price">٩٠ ج.م</span></article>
+    <article class="item"><div><h3>مولتن شوكولاتة</h3><p>كيك شوكولاتة دافئ بقلب سايح.</p></div><span class="price">١٠٥ ج.م</span></article>
+  </section>
+  <section id="drinks">
+    <div class="section-title"><h2>Drinks</h2></div>
+    <article class="item"><div><h3>آيس لاتيه</h3><p>إسبريسو وحليب بارد مع الثلج.</p></div><span class="price">٨٠ ج.م</span></article>
+    <article class="item"><div><h3>موهيتو كلاسيك</h3><p>ليمون، نعناع، وصودا.</p></div><span class="price">٧٥ ج.م</span></article>
+    <article class="item"><div><h3>قهوة تركي</h3><p>قهوة تركي تُحضّر حسب الطلب.</p></div><span class="price">٤٥ ج.م</span></article>
+  </section>
+  <p class="note">الأسعار والأصناف تجريبية للعرض وليست قائمة أسعار حقيقية.</p>
+</main>
+<footer>HESSEN ALSHOKFY · GOOD FOOD, GOOD MOMENTS</footer>
+</body>
+</html>
